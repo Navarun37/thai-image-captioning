@@ -1,0 +1,34 @@
+# ── Python ───────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ── Virtual Environments ──────────────────
+venv/
+env/
+.venv/
+.env
+
+# ── Jupyter ───────────────────────────────
+.ipynb_checkpoints/
+
+# ── Kaggle Data (ห้าม commit) ──────────────
+data/
+
+# ── Model cache (ใหญ่มาก) ─────────────────
+~/.cache/huggingface/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# ── Output (CSV ขนาดใหญ่) ─────────────────
+outputs/submissions/*.csv
+
+# ── OS ────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ───────────────────────────────────
+.vscode/
+.idea/
